@@ -6,7 +6,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 payload = {
-    "action_run_link": "PLACEHOLDER",
+    "action_run_link": "https://github.com/andrecalil/b12-application/actions/runs/24843628131",
     "email": "andre@calil.com.br",
     "name": "Andre Calil",
     "repository_link": "https://github.com/andrecalil/b12-application",
